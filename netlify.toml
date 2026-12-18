@@ -1,0 +1,33 @@
+[build]
+  command = "npm run build:netlify"
+  publish = "frontend/dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = [
+    "data/geojson/hanoi_126_units.geojson",
+    "data/geojson/hanoi_province.geojson",
+    "data/processed/population_2025.csv",
+    "data/processed/legacy_mapping_hanoi.csv",
+    "data/processed/pois_joined.csv",
+    "data/processed/businesses_joined.csv",
+    "data/processed/roads_joined.geojson",
+    "data/processed/validation_report.json"
+  ]
+
+# Toàn bộ lời gọi /api/* trên cùng domain Netlify được chuyển tới Express Backend Function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+# Hỗ trợ React Router SPA (không lỗi 404 khi tải lại trang /map, /decision...)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

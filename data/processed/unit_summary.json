@@ -1,0 +1,1010 @@
+[
+  {
+    "code": "00004",
+    "name": "Phường Ba Đình",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.944,
+    "poi_count": 448,
+    "business_count": 361
+  },
+  {
+    "code": "00008",
+    "name": "Phường Ngọc Hà",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.617,
+    "poi_count": 172,
+    "business_count": 100
+  },
+  {
+    "code": "00025",
+    "name": "Phường Giảng Võ",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.574,
+    "poi_count": 282,
+    "business_count": 154
+  },
+  {
+    "code": "00070",
+    "name": "Phường Hoàn Kiếm",
+    "unit_type": "phuong",
+    "area_km2_computed": 1.908,
+    "poi_count": 1467,
+    "business_count": 1358
+  },
+  {
+    "code": "00082",
+    "name": "Phường Cửa Nam",
+    "unit_type": "phuong",
+    "area_km2_computed": 1.665,
+    "poi_count": 385,
+    "business_count": 291
+  },
+  {
+    "code": "00091",
+    "name": "Phường Phú Thượng",
+    "unit_type": "phuong",
+    "area_km2_computed": 7.231,
+    "poi_count": 48,
+    "business_count": 16
+  },
+  {
+    "code": "00097",
+    "name": "Phường Hồng Hà",
+    "unit_type": "phuong",
+    "area_km2_computed": 15.259,
+    "poi_count": 120,
+    "business_count": 70
+  },
+  {
+    "code": "00103",
+    "name": "Phường Tây Hồ",
+    "unit_type": "phuong",
+    "area_km2_computed": 10.557,
+    "poi_count": 460,
+    "business_count": 354
+  },
+  {
+    "code": "00118",
+    "name": "Phường Bồ Đề",
+    "unit_type": "phuong",
+    "area_km2_computed": 12.531,
+    "poi_count": 264,
+    "business_count": 138
+  },
+  {
+    "code": "00127",
+    "name": "Phường Việt Hưng",
+    "unit_type": "phuong",
+    "area_km2_computed": 12.897,
+    "poi_count": 167,
+    "business_count": 68
+  },
+  {
+    "code": "00136",
+    "name": "Phường Phúc Lợi",
+    "unit_type": "phuong",
+    "area_km2_computed": 10.242,
+    "poi_count": 130,
+    "business_count": 44
+  },
+  {
+    "code": "00145",
+    "name": "Phường Long Biên",
+    "unit_type": "phuong",
+    "area_km2_computed": 19.356,
+    "poi_count": 89,
+    "business_count": 33
+  },
+  {
+    "code": "00160",
+    "name": "Phường Nghĩa Đô",
+    "unit_type": "phuong",
+    "area_km2_computed": 4.38,
+    "poi_count": 429,
+    "business_count": 317
+  },
+  {
+    "code": "00166",
+    "name": "Phường Cầu Giấy",
+    "unit_type": "phuong",
+    "area_km2_computed": 3.924,
+    "poi_count": 350,
+    "business_count": 231
+  },
+  {
+    "code": "00175",
+    "name": "Phường Yên Hoà",
+    "unit_type": "phuong",
+    "area_km2_computed": 4.131,
+    "poi_count": 344,
+    "business_count": 233
+  },
+  {
+    "code": "00190",
+    "name": "Phường Ô Chợ Dừa",
+    "unit_type": "phuong",
+    "area_km2_computed": 1.826,
+    "poi_count": 154,
+    "business_count": 97
+  },
+  {
+    "code": "00199",
+    "name": "Phường Láng",
+    "unit_type": "phuong",
+    "area_km2_computed": 1.883,
+    "poi_count": 157,
+    "business_count": 83
+  },
+  {
+    "code": "00226",
+    "name": "Phường Văn Miếu - Quốc Tử Giám",
+    "unit_type": "phuong",
+    "area_km2_computed": 1.929,
+    "poi_count": 188,
+    "business_count": 141
+  },
+  {
+    "code": "00229",
+    "name": "Phường Kim Liên",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.429,
+    "poi_count": 278,
+    "business_count": 198
+  },
+  {
+    "code": "00235",
+    "name": "Phường Đống Đa",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.072,
+    "poi_count": 211,
+    "business_count": 122
+  },
+  {
+    "code": "00256",
+    "name": "Phường Hai Bà Trưng",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.62,
+    "poi_count": 609,
+    "business_count": 508
+  },
+  {
+    "code": "00283",
+    "name": "Phường Vĩnh Tuy",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.313,
+    "poi_count": 118,
+    "business_count": 64
+  },
+  {
+    "code": "00292",
+    "name": "Phường Bạch Mai",
+    "unit_type": "phuong",
+    "area_km2_computed": 2.906,
+    "poi_count": 242,
+    "business_count": 143
+  },
+  {
+    "code": "00301",
+    "name": "Phường Vĩnh Hưng",
+    "unit_type": "phuong",
+    "area_km2_computed": 4.376,
+    "poi_count": 64,
+    "business_count": 28
+  },
+  {
+    "code": "00316",
+    "name": "Phường Định Công",
+    "unit_type": "phuong",
+    "area_km2_computed": 5.336,
+    "poi_count": 120,
+    "business_count": 56
+  },
+  {
+    "code": "00322",
+    "name": "Phường Tương Mai",
+    "unit_type": "phuong",
+    "area_km2_computed": 3.566,
+    "poi_count": 161,
+    "business_count": 83
+  },
+  {
+    "code": "00328",
+    "name": "Phường Lĩnh Nam",
+    "unit_type": "phuong",
+    "area_km2_computed": 10.747,
+    "poi_count": 25,
+    "business_count": 5
+  },
+  {
+    "code": "00331",
+    "name": "Phường Hoàng Mai",
+    "unit_type": "phuong",
+    "area_km2_computed": 8.725,
+    "poi_count": 142,
+    "business_count": 55
+  },
+  {
+    "code": "00337",
+    "name": "Phường Hoàng Liệt",
+    "unit_type": "phuong",
+    "area_km2_computed": 4.053,
+    "poi_count": 94,
+    "business_count": 41
+  },
+  {
+    "code": "00340",
+    "name": "Phường Yên Sở",
+    "unit_type": "phuong",
+    "area_km2_computed": 5.546,
+    "poi_count": 54,
+    "business_count": 12
+  },
+  {
+    "code": "00352",
+    "name": "Phường Phương Liệt",
+    "unit_type": "phuong",
+    "area_km2_computed": 3.252,
+    "poi_count": 133,
+    "business_count": 80
+  },
+  {
+    "code": "00364",
+    "name": "Phường Khương Đình",
+    "unit_type": "phuong",
+    "area_km2_computed": 3.095,
+    "poi_count": 124,
+    "business_count": 69
+  },
+  {
+    "code": "00367",
+    "name": "Phường Thanh Xuân",
+    "unit_type": "phuong",
+    "area_km2_computed": 3.26,
+    "poi_count": 192,
+    "business_count": 94
+  },
+  {
+    "code": "00376",
+    "name": "Xã Sóc Sơn",
+    "unit_type": "xa",
+    "area_km2_computed": 68.545,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00382",
+    "name": "Xã Kim Anh",
+    "unit_type": "xa",
+    "area_km2_computed": 52.688,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00385",
+    "name": "Xã Trung Giã",
+    "unit_type": "xa",
+    "area_km2_computed": 77.679,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00430",
+    "name": "Xã Đa Phúc",
+    "unit_type": "xa",
+    "area_km2_computed": 55.235,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00433",
+    "name": "Xã Nội Bài",
+    "unit_type": "xa",
+    "area_km2_computed": 51.239,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00454",
+    "name": "Xã Đông Anh",
+    "unit_type": "xa",
+    "area_km2_computed": 48.877,
+    "poi_count": 92,
+    "business_count": 18
+  },
+  {
+    "code": "00466",
+    "name": "Xã Phúc Thịnh",
+    "unit_type": "xa",
+    "area_km2_computed": 42.723,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00475",
+    "name": "Xã Thư Lâm",
+    "unit_type": "xa",
+    "area_km2_computed": 43.839,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00493",
+    "name": "Xã Thiên Lộc",
+    "unit_type": "xa",
+    "area_km2_computed": 27.893,
+    "poi_count": 27,
+    "business_count": 1
+  },
+  {
+    "code": "00508",
+    "name": "Xã Vĩnh Thanh",
+    "unit_type": "xa",
+    "area_km2_computed": 22.46,
+    "poi_count": 45,
+    "business_count": 10
+  },
+  {
+    "code": "00541",
+    "name": "Xã Phù Đổng",
+    "unit_type": "xa",
+    "area_km2_computed": 41.686,
+    "poi_count": 73,
+    "business_count": 9
+  },
+  {
+    "code": "00562",
+    "name": "Xã Thuận An",
+    "unit_type": "xa",
+    "area_km2_computed": 29.64,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "00565",
+    "name": "Xã Gia Lâm",
+    "unit_type": "xa",
+    "area_km2_computed": 25.519,
+    "poi_count": 58,
+    "business_count": 23
+  },
+  {
+    "code": "00577",
+    "name": "Xã Bát Tràng",
+    "unit_type": "xa",
+    "area_km2_computed": 20.871,
+    "poi_count": 47,
+    "business_count": 9
+  },
+  {
+    "code": "00592",
+    "name": "Phường Từ Liêm",
+    "unit_type": "phuong",
+    "area_km2_computed": 10.045,
+    "poi_count": 299,
+    "business_count": 149
+  },
+  {
+    "code": "00598",
+    "name": "Phường Thượng Cát",
+    "unit_type": "phuong",
+    "area_km2_computed": 14.712,
+    "poi_count": 33,
+    "business_count": 4
+  },
+  {
+    "code": "00602",
+    "name": "Phường Đông Ngạc",
+    "unit_type": "phuong",
+    "area_km2_computed": 8.878,
+    "poi_count": 378,
+    "business_count": 291
+  },
+  {
+    "code": "00611",
+    "name": "Phường Xuân Đỉnh",
+    "unit_type": "phuong",
+    "area_km2_computed": 5.458,
+    "poi_count": 99,
+    "business_count": 42
+  },
+  {
+    "code": "00613",
+    "name": "Phường Tây Tựu",
+    "unit_type": "phuong",
+    "area_km2_computed": 7.522,
+    "poi_count": 71,
+    "business_count": 37
+  },
+  {
+    "code": "00619",
+    "name": "Phường Phú Diễn",
+    "unit_type": "phuong",
+    "area_km2_computed": 6.319,
+    "poi_count": 100,
+    "business_count": 47
+  },
+  {
+    "code": "00622",
+    "name": "Phường Xuân Phương",
+    "unit_type": "phuong",
+    "area_km2_computed": 10.81,
+    "poi_count": 106,
+    "business_count": 27
+  },
+  {
+    "code": "00634",
+    "name": "Phường Tây Mỗ",
+    "unit_type": "phuong",
+    "area_km2_computed": 5.529,
+    "poi_count": 123,
+    "business_count": 48
+  },
+  {
+    "code": "00637",
+    "name": "Phường Đại Mỗ",
+    "unit_type": "phuong",
+    "area_km2_computed": 8.059,
+    "poi_count": 113,
+    "business_count": 50
+  },
+  {
+    "code": "00640",
+    "name": "Xã Thanh Trì",
+    "unit_type": "xa",
+    "area_km2_computed": 9.924,
+    "poi_count": 74,
+    "business_count": 15
+  },
+  {
+    "code": "00643",
+    "name": "Phường Thanh Liệt",
+    "unit_type": "phuong",
+    "area_km2_computed": 6.424,
+    "poi_count": 85,
+    "business_count": 26
+  },
+  {
+    "code": "00664",
+    "name": "Xã Đại Thanh",
+    "unit_type": "xa",
+    "area_km2_computed": 18.944,
+    "poi_count": 48,
+    "business_count": 11
+  },
+  {
+    "code": "00679",
+    "name": "Xã Ngọc Hồi",
+    "unit_type": "xa",
+    "area_km2_computed": 13.339,
+    "poi_count": 21,
+    "business_count": 3
+  },
+  {
+    "code": "00685",
+    "name": "Xã Nam Phù",
+    "unit_type": "xa",
+    "area_km2_computed": 13.624,
+    "poi_count": 15,
+    "business_count": 3
+  },
+  {
+    "code": "04930",
+    "name": "Xã Yên Xuân",
+    "unit_type": "xa",
+    "area_km2_computed": 70.696,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "08974",
+    "name": "Xã Quang Minh",
+    "unit_type": "xa",
+    "area_km2_computed": 32.065,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "08980",
+    "name": "Xã Yên Lãng",
+    "unit_type": "xa",
+    "area_km2_computed": 44.914,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "08995",
+    "name": "Xã Tiến Thắng",
+    "unit_type": "xa",
+    "area_km2_computed": 36.384,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09022",
+    "name": "Xã Mê Linh",
+    "unit_type": "xa",
+    "area_km2_computed": 35.108,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09552",
+    "name": "Phường Kiến Hưng",
+    "unit_type": "phuong",
+    "area_km2_computed": 6.352,
+    "poi_count": 72,
+    "business_count": 16
+  },
+  {
+    "code": "09556",
+    "name": "Phường Hà Đông",
+    "unit_type": "phuong",
+    "area_km2_computed": 9.317,
+    "poi_count": 332,
+    "business_count": 134
+  },
+  {
+    "code": "09562",
+    "name": "Phường Yên Nghĩa",
+    "unit_type": "phuong",
+    "area_km2_computed": 13.183,
+    "poi_count": 45,
+    "business_count": 8
+  },
+  {
+    "code": "09568",
+    "name": "Phường Phú Lương",
+    "unit_type": "phuong",
+    "area_km2_computed": 9.474,
+    "poi_count": 31,
+    "business_count": 9
+  },
+  {
+    "code": "09574",
+    "name": "Phường Sơn Tây",
+    "unit_type": "phuong",
+    "area_km2_computed": 23.095,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09604",
+    "name": "Phường Tùng Thiện",
+    "unit_type": "phuong",
+    "area_km2_computed": 32.386,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09616",
+    "name": "Xã Đoài Phương",
+    "unit_type": "xa",
+    "area_km2_computed": 57.196,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09619",
+    "name": "Xã Quảng Oai",
+    "unit_type": "xa",
+    "area_km2_computed": 48.344,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09634",
+    "name": "Xã Cổ Đô",
+    "unit_type": "xa",
+    "area_km2_computed": 53.257,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09661",
+    "name": "Xã Minh Châu",
+    "unit_type": "xa",
+    "area_km2_computed": 9.869,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09664",
+    "name": "Xã Vật Lại",
+    "unit_type": "xa",
+    "area_km2_computed": 51.43,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09676",
+    "name": "Xã Bất Bạt",
+    "unit_type": "xa",
+    "area_km2_computed": 56.058,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09694",
+    "name": "Xã Suối Hai",
+    "unit_type": "xa",
+    "area_km2_computed": 53.488,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09700",
+    "name": "Xã Ba Vì",
+    "unit_type": "xa",
+    "area_km2_computed": 81.228,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09706",
+    "name": "Xã Yên Bài",
+    "unit_type": "xa",
+    "area_km2_computed": 68.194,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09715",
+    "name": "Xã Phúc Thọ",
+    "unit_type": "xa",
+    "area_km2_computed": 39.621,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09739",
+    "name": "Xã Phúc Lộc",
+    "unit_type": "xa",
+    "area_km2_computed": 41.196,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09772",
+    "name": "Xã Hát Môn",
+    "unit_type": "xa",
+    "area_km2_computed": 37.589,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09784",
+    "name": "Xã Đan Phượng",
+    "unit_type": "xa",
+    "area_km2_computed": 15.267,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09787",
+    "name": "Xã Liên Minh",
+    "unit_type": "xa",
+    "area_km2_computed": 23.809,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09817",
+    "name": "Xã Ô Diên",
+    "unit_type": "xa",
+    "area_km2_computed": 31.718,
+    "poi_count": 6,
+    "business_count": 0
+  },
+  {
+    "code": "09832",
+    "name": "Xã Hoài Đức",
+    "unit_type": "xa",
+    "area_km2_computed": 16.705,
+    "poi_count": 19,
+    "business_count": 6
+  },
+  {
+    "code": "09856",
+    "name": "Xã Dương Hoà",
+    "unit_type": "xa",
+    "area_km2_computed": 17.423,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09871",
+    "name": "Xã Sơn Đồng",
+    "unit_type": "xa",
+    "area_km2_computed": 21.537,
+    "poi_count": 33,
+    "business_count": 12
+  },
+  {
+    "code": "09877",
+    "name": "Xã An Khánh",
+    "unit_type": "xa",
+    "area_km2_computed": 28.78,
+    "poi_count": 43,
+    "business_count": 11
+  },
+  {
+    "code": "09886",
+    "name": "Phường Dương Nội",
+    "unit_type": "phuong",
+    "area_km2_computed": 7.723,
+    "poi_count": 90,
+    "business_count": 28
+  },
+  {
+    "code": "09895",
+    "name": "Xã Quốc Oai",
+    "unit_type": "xa",
+    "area_km2_computed": 23.337,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09910",
+    "name": "Xã Kiều Phú",
+    "unit_type": "xa",
+    "area_km2_computed": 34.49,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09931",
+    "name": "Xã Hưng Đạo",
+    "unit_type": "xa",
+    "area_km2_computed": 24.908,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09952",
+    "name": "Xã Phú Cát",
+    "unit_type": "xa",
+    "area_km2_computed": 51.187,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09955",
+    "name": "Xã Thạch Thất",
+    "unit_type": "xa",
+    "area_km2_computed": 31.911,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09982",
+    "name": "Xã Hạ Bằng",
+    "unit_type": "xa",
+    "area_km2_computed": 31.396,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "09988",
+    "name": "Xã Hoà Lạc",
+    "unit_type": "xa",
+    "area_km2_computed": 43.39,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10003",
+    "name": "Xã Tây Phương",
+    "unit_type": "xa",
+    "area_km2_computed": 31.654,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10015",
+    "name": "Phường Chương Mỹ",
+    "unit_type": "phuong",
+    "area_km2_computed": 38.851,
+    "poi_count": 6,
+    "business_count": 0
+  },
+  {
+    "code": "10030",
+    "name": "Xã Phú Nghĩa",
+    "unit_type": "xa",
+    "area_km2_computed": 40.211,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10045",
+    "name": "Xã Xuân Mai",
+    "unit_type": "xa",
+    "area_km2_computed": 50.746,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10072",
+    "name": "Xã Quảng Bị",
+    "unit_type": "xa",
+    "area_km2_computed": 37.169,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10081",
+    "name": "Xã Trần Phú",
+    "unit_type": "xa",
+    "area_km2_computed": 44.213,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10096",
+    "name": "Xã Hoà Phú",
+    "unit_type": "xa",
+    "area_km2_computed": 29.749,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10114",
+    "name": "Xã Thanh Oai",
+    "unit_type": "xa",
+    "area_km2_computed": 26.954,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10126",
+    "name": "Xã Bình Minh",
+    "unit_type": "xa",
+    "area_km2_computed": 29.791,
+    "poi_count": 27,
+    "business_count": 6
+  },
+  {
+    "code": "10144",
+    "name": "Xã Tam Hưng",
+    "unit_type": "xa",
+    "area_km2_computed": 29.353,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10180",
+    "name": "Xã Dân Hoà",
+    "unit_type": "xa",
+    "area_km2_computed": 38.457,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10183",
+    "name": "Xã Thường Tín",
+    "unit_type": "xa",
+    "area_km2_computed": 28.308,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10210",
+    "name": "Xã Hồng Vân",
+    "unit_type": "xa",
+    "area_km2_computed": 24.348,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10231",
+    "name": "Xã Thượng Phúc",
+    "unit_type": "xa",
+    "area_km2_computed": 28.94,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10237",
+    "name": "Xã Chương Dương",
+    "unit_type": "xa",
+    "area_km2_computed": 28.681,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10273",
+    "name": "Xã Phú Xuyên",
+    "unit_type": "xa",
+    "area_km2_computed": 60.13,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10279",
+    "name": "Xã Phượng Dực",
+    "unit_type": "xa",
+    "area_km2_computed": 44.623,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10330",
+    "name": "Xã Chuyên Mỹ",
+    "unit_type": "xa",
+    "area_km2_computed": 35.533,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10342",
+    "name": "Xã Đại Xuyên",
+    "unit_type": "xa",
+    "area_km2_computed": 51.352,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10354",
+    "name": "Xã Vân Đình",
+    "unit_type": "xa",
+    "area_km2_computed": 41.435,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10369",
+    "name": "Xã Ứng Thiên",
+    "unit_type": "xa",
+    "area_km2_computed": 38.486,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10402",
+    "name": "Xã Ứng Hoà",
+    "unit_type": "xa",
+    "area_km2_computed": 67.692,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10417",
+    "name": "Xã Hoà Xá",
+    "unit_type": "xa",
+    "area_km2_computed": 40.419,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10441",
+    "name": "Xã Mỹ Đức",
+    "unit_type": "xa",
+    "area_km2_computed": 53.015,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10459",
+    "name": "Xã Phúc Sơn",
+    "unit_type": "xa",
+    "area_km2_computed": 49.212,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10465",
+    "name": "Xã Hồng Sơn",
+    "unit_type": "xa",
+    "area_km2_computed": 54.445,
+    "poi_count": 0,
+    "business_count": 0
+  },
+  {
+    "code": "10489",
+    "name": "Xã Hương Sơn",
+    "unit_type": "xa",
+    "area_km2_computed": 68.533,
+    "poi_count": 0,
+    "business_count": 0
+  }
+]

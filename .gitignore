@@ -1,0 +1,28 @@
+# Secrets – KHÔNG BAO GIỜ commit key thật
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dữ liệu thô dung lượng lớn (tải lại bằng script collect)
+data/raw/**
+!data/raw/.gitkeep
+data/processed/*.gpkg
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

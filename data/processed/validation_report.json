@@ -1,0 +1,70 @@
+{
+  "validated_at": "2026-12-18",
+  "checks": {
+    "administrative_units": {
+      "total": 126,
+      "phuong": 51,
+      "xa": 75,
+      "duplicate_codes": 0,
+      "invalid_geometry": 0,
+      "missing_source": 0,
+      "passed": true
+    },
+    "pois": {
+      "total": 10915,
+      "inside_hanoi": 10832,
+      "outside_hanoi": 83,
+      "duplicate_external_id": 0,
+      "missing_source": 0,
+      "by_category": {
+        "food": 2822,
+        "shopping": 2238,
+        "transport": 2126,
+        "education": 1021,
+        "finance": 1001,
+        "lodging": 578,
+        "other": 568,
+        "health": 374,
+        "government": 97,
+        "entertainment": 90
+      },
+      "passed": true
+    },
+    "businesses": {
+      "total": 6726,
+      "inside_hanoi": 6700,
+      "outside_hanoi": 26,
+      "duplicate_external_id": 0,
+      "entity_types": {
+        "business_location": 6726
+      },
+      "passed": true
+    },
+    "roads": {
+      "total": 14134,
+      "invalid_geometry": 0,
+      "by_class": {
+        "secondary": 4651,
+        "alley": 4223,
+        "main": 3467,
+        "sub_alley": 1793
+      },
+      "passed": true
+    },
+    "population": {
+      "total_units": 126,
+      "matched_units": 126,
+      "missing_units": 0,
+      "stat_year": 2025,
+      "total_population": 8807523,
+      "total_area_km2_official": 3359.77,
+      "source": "Công văn 2896/BNV-CQĐP (27/05/2025) qua Wikipedia tiếng Việt",
+      "passed": true
+    },
+    "legacy_mapping": {
+      "mapped_units": 126,
+      "passed": true
+    }
+  },
+  "passed": true
+}
