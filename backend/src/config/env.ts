@@ -3,24 +3,44 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+function getCurrentDir(): string {
+  try {
+    if (typeof import.meta !== 'undefined' && import.meta.url) {
+      return path.dirname(fileURLToPath(import.meta.url));
+    }
+  } catch {
+    // ignore in CJS bundle
+  }
+  return process.cwd();
+}
 
-export const PROJECT_ROOT = path.resolve(__dirname, '..', '..', '..');
-dotenv.config({ path: path.join(PROJECT_ROOT, '.env') });
+const currentDir = getCurrentDir();
+export const PROJECT_ROOT = path.resolve(currentDir, '..', '..', '..');
+
+const envCandidates = [
+  path.join(process.cwd(), '.env'),
+  path.join(PROJECT_ROOT, '.env'),
+];
+for (const envFile of envCandidates) {
+  if (fs.existsSync(envFile)) {
+    dotenv.config({ path: envFile });
+    break;
+  }
+}
 
 function resolveDataDir(): string {
   const candidates = [
     path.join(process.cwd(), 'data'),
     path.join(PROJECT_ROOT, 'data'),
-    path.resolve(__dirname, '..', '..', 'data'),
+    path.resolve(currentDir, '..', '..', 'data'),
+    '/var/task/data',
   ];
   for (const dir of candidates) {
     if (fs.existsSync(path.join(dir, 'geojson', 'hanoi_126_units.geojson'))) {
       return dir;
     }
   }
-  return path.join(PROJECT_ROOT, 'data');
+  return path.join(process.cwd(), 'data');
 }
 
 export const ENV = {
